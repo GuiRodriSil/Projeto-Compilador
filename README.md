@@ -1,6 +1,6 @@
 # Projeto do Compilador  
 
-Projeto academido desenvolvido para a disciplina de Linguagens formais e Compiladores 
+Projeto academico desenvolvido para a disciplina de Linguagens formais e Compiladores 
 
 
 ## Requisitos
@@ -32,7 +32,3 @@ python -m pytest tests/validos      # só os casos válidos
 python -m pytest tests/invalidos    # só os casos inválidos
 ```
 
-## Alunos 
-
-| Nome | Função |
-| --- | --- |
